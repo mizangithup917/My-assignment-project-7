@@ -1,0 +1,129 @@
+[
+  {
+    "id":1001,
+    "title": "Login Issue",
+    "description": "User unable to log in despite correct credentials.",
+    "customer": "John Doe",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2025-09-01T09:30:00Z"
+  },
+  {
+    "id":1002,
+    "title": "Payment Failure",
+    "description": "Payment not going through for Visa card users.",
+    "customer": "Jane Smith",
+    "priority": "Medium",
+    "status": "In Progress",
+    "createdAt": "2025-09-02T11:15:00Z"
+  },
+  {
+    "id":1003,
+    "title": "App Crash",
+    "description": "Mobile app crashes on checkout screen.",
+    "customer": "Michael Brown",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2025-09-03T14:00:00Z"
+  },
+  {
+    "id":1004,
+    "title": "Delayed Order",
+    "description": "Customer did not receive order within promised delivery date.",
+    "customer": "Emily Davis",
+    "priority": "Low",
+    "status": "Open",
+    "createdAt": "2025-09-04T16:20:00Z"
+  },
+  {
+    "id":1005,
+    "title": "Email Not Received",
+    "description": "Customer not receiving confirmation emails.",
+    "customer": "Chris Johnson",
+    "priority": "Medium",
+    "status": "Resolved",
+    "createdAt": "2025-09-05T10:45:00Z"
+  },
+  {
+    "id":1006,
+    "title": "Refund Request",
+    "description": "Customer requested refund for faulty product.",
+    "customer": "Sarah Wilson",
+    "priority": "High",
+    "status": "In Progress",
+    "createdAt": "2025-09-06T12:10:00Z"
+  },
+  {
+    "id":1007,
+    "title": "UI Bug",
+    "description": "Submit button overlaps text on mobile screens.",
+    "customer": "David Martinez",
+    "priority": "Low",
+    "status": "Open",
+    "createdAt": "2025-09-07T18:30:00Z"
+  },
+  {
+    "id":1008,
+    "title": "Wrong Invoice",
+    "description": "Invoice sent shows incorrect billing details.",
+    "customer": "Sophia Anderson",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "2025-09-08T08:55:00Z"
+  },
+  {
+    "id":1009,
+    "title": "Feature Request",
+    "description": "Customer requested dark mode feature in app.",
+    "customer": "James Lee",
+    "priority": "Low",
+    "status": "Open",
+    "createdAt": "2025-09-09T13:40:00Z"
+  },
+  {
+    "id":1010,
+    "title": "Server Downtime",
+    "description": "Site was down for 15 minutes during peak hours.",
+    "customer": "Olivia Taylor",
+    "priority": "High",
+    "status": "Resolved",
+    "createdAt": "2025-09-10T21:00:00Z"
+  },
+  {
+    "id":1011,
+    "title": "App Update Problem",
+    "description": "Latest version of app not installing properly.",
+    "customer": "Daniel Thomas",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "2025-09-11T15:25:00Z"
+  },
+  {
+    "id":1012,
+    "title": "Password Reset Issue",
+    "description": "Password reset link expired immediately after request.",
+    "customer": "Isabella Harris",
+    "priority": "High",
+    "status": "In Progress",
+    "createdAt": "2025-09-12T17:50:00Z"
+  },
+  {
+    "id":1013,
+    "title": "Multiple Charges",
+    "description": "Customer charged twice for same order.",
+    "customer": "William Clark",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2025-09-13T20:35:00Z"
+  },
+  {
+    "id":1014,
+    "title": "Shipping Address Error",
+    "description": "System not allowing users to update shipping address.",
+    "customer": "Mia Lewis",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "2025-09-14T09:10:00Z"
+  }
+
+]
